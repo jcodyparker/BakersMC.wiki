@@ -1,4 +1,4 @@
-**IP Address:** * * * play.BakersMC.net
+**IP Address:**  play.BakersMC.net
 
 **Website:**  www.BakersMC.net
 
