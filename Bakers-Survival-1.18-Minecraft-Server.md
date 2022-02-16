@@ -1,5 +1,5 @@
-IP:  play.BakersMC.net
+**IP:**  play.BakersMC.net
 
-Website:  www.BakersMC.net
+**Website:**  www.BakersMC.net
 
-Discord:  discord.BakersMC.net
+**Discord:**  discord.BakersMC.net
